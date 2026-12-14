@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The app uses Python standard library + Ollama local HTTP API.
